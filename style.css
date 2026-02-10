@@ -1,0 +1,58 @@
+    :root {
+      --base: #ffc600;
+      --spacing: 10px;
+      --blur: 10px;
+    }
+
+    img {
+      padding: var(--spacing);
+      background: var(--base);
+      filter: blur(var(--blur));
+      height: 500px;
+      width: 800px;
+    }
+
+    .hl {
+      color: var(--base);
+    }
+    .save-btn, .reset-btn {
+        background-color: var(--base);
+        border: none;
+        padding: 10px 20px;
+        color: white;
+        font-size: 20px;
+        cursor: pointer;
+    }
+    .save-btn:hover,
+     .reset-btn:hover {
+        opacity: 0.8;
+        transform: scale(1.05);
+    }
+
+    /*
+      misc styles, nothing to do with CSS variables
+    */
+
+    body {
+      text-align: center;
+      background: #193549;
+      color: white;
+      font-family: 'helvetica neue', sans-serif;
+      font-weight: 100;
+      font-size: 50px;
+        margin: 0;
+        padding: 0;
+    }
+
+    .controls {
+      margin-bottom: 50px;
+    }
+
+    input {
+      width: 100px;
+    }
+    p.message {
+        margin-top: 20px;
+        font-size: 18px;
+        color: #ffcc00;
+    }
